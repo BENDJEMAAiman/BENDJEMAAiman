@@ -52,8 +52,8 @@ and machine learning.
 ## GitHub Stats
 
 <p align="center">
-  <img src="./profile/stats.svg" height="170" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" height="170" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=BENDJEMAAiman&show_icons=true&theme=tokyonight&hide_border=true" height="170">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BENDJEMAAiman&layout=compact&theme=tokyonight&hide_border=true" height="170">
 </p>
 
 
