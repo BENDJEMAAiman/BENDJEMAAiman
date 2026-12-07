@@ -48,12 +48,14 @@ and machine learning.
 
 ---
 
+
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-flame-three-48.vercel.app/api?username=BENDJEMAAiman&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" height="170">
- <img src="https://github-readme-stats-flame-three-48.vercel.app/api/top-langs/?username=BENDJEMAAiman&layout=compact&count_private=true&hide_border=true&v=20261010" height="170">
+  <img src="./profile/stats.svg" height="170" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="170" alt="Top Languages" />
 </p>
+
 
 ---
 
