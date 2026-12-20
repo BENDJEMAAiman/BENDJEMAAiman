@@ -1,4 +1,4 @@
-# Hi, I'm Imane! 👋
+# Heey, I'm Imene
 
 ## About Me
 
