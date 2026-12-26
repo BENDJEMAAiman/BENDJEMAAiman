@@ -1,7 +1,4 @@
 # Heey
-
-## About Me
-
 I'm a Computer Science student at ENSIA interested in software development,
 data, and artificial intelligence.
 I enjoy building applications, learning new technologies, and turning
