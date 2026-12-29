@@ -4,15 +4,6 @@ data, and artificial intelligence.
 I enjoy building applications, learning new technologies, and turning
 ideas into practical projects.
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-flame-three-48.vercel.app/api/top-langs/?username=BENDJEMAAiman&layout=compact&count_private=true&theme=tokyonight&hide_border=true&refresh=202612071600" height="170">
-</p>
-
-
-
----
 
 ## Featured Projects
 
